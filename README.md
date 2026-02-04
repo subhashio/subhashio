@@ -92,19 +92,6 @@ I enjoy solving real problems and building systems that scale with performance a
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subhash-adhikari-045018305/)
 [![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:subhashadhikari057@gmail.com)
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=subhashadhikari057&show_icons=true&theme=onedark" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=subhashadhikari057&theme=onedark" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhashadhikari057&layout=compact&theme=onedark" />
-</p>
 
 ---
 
