@@ -1,6 +1,6 @@
 <div align="center">
 
-[<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000d1a,50:003566,100:000d1a&height=200&section=header&text=Subhash%20Adhikari&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend Engineer&descAlignY=58&descSize=18&descColor=38bdf8&animation=fadeIn" />](https://capsule-render.vercel.app/api?type=waving&color=0:000d1a,50:003566,100:000d1a&height=200&section=header&text=Subhash%20Adhikari&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer&descAlignY=58&descSize=18&descColor=38bdf8&animation=fadeIn)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000d1a,50:003566,100:000d1a&height=200&section=header&text=Subhash%20Adhikari&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer&descAlignY=58&descSize=18&descColor=38bdf8&animation=fadeIn" />
 
 </div>
 
@@ -16,21 +16,11 @@
 
 ## About Me
 
-```ts
-$ whoami
-  Subhash Adhikari — Backend Engineer, Kathmandu
+<div align="center">
+<img src="https://raw.githubusercontent.com/subhashadhikari057/subhashadhikari057/main/terminal.svg" alt="About Me" />
+</div>
 
-$ cat focus.txt
-  REST APIs · Database Architecture · Auth Systems · Backend Workflows
-
-$ cat currently.txt
-  System Design · DSA & Problem Solving
-
-$ echo $PHILOSOPHY
-  "Build things that scale — clean, reliable, and production-ready."
-```
-
-While I work across the full stack, my core strength is **backend engineering** — designing systems that are maintainable, performant, and built to last.
+> Across the full stack, but **backend at heart** — designing systems that are maintainable, performant, and built to last.
 
 ---
 
@@ -71,7 +61,7 @@ While I work across the full stack, my core strength is **backend engineering** 
 
 <div align="center">
 
-<img src="https://github-readme-stats-kappa-mocha-98.vercel.app/api?username=subhashadhikari057&show_icons=true&hide_border=true&bg_color=000d1a&title_color=38bdf8&icon_color=38bdf8&text_color=bae6fd&rank_icon=github" height="165"/>
+<img src="https://github-readme-stats-kappa-mocha-98.vercel.app/api?username=subhashadhikari057&show_icons=true&hide_border=true&bg_color=000d1a&title_color=38bdf8&icon_color=38bdf8&text_color=bae6fd&rank_icon=github&hide=contribs" height="165"/>
 &nbsp;&nbsp;
 <img src="https://github-readme-stats-kappa-mocha-98.vercel.app/api/top-langs/?username=subhashadhikari057&layout=compact&hide_border=true&bg_color=000d1a&title_color=38bdf8&text_color=bae6fd&langs_count=7" height="165"/>
 
@@ -100,7 +90,7 @@ While I work across the full stack, my core strength is **backend engineering** 
 - I'd rather spend an hour naming things right than a day untangling bad names
 - A well-designed schema saves more time than any clever algorithm
 
-> *"Any fool can write code that a computer can understand. Good programmers write code that humans can understand"* — Kent Beck
+> *"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."* — Martin Fowler
 
 ---
 
