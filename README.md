@@ -61,13 +61,13 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats-kappa-mocha-98.vercel.app/api?username=subhashadhikari057&show_icons=true&hide_border=true&bg_color=000d1a&title_color=38bdf8&icon_color=38bdf8&text_color=bae6fd&rank_icon=github&hide=contribs" height="165"/>
+<img src="https://github-readme-stats-kappa-mocha-98.vercel.app/api?username=subhashio&show_icons=true&hide_border=true&bg_color=000d1a&title_color=38bdf8&icon_color=38bdf8&text_color=bae6fd&rank_icon=github&hide=contribs" height="165"/>
 &nbsp;&nbsp;
-<img src="https://github-readme-stats-kappa-mocha-98.vercel.app/api/top-langs/?username=subhashadhikari057&layout=compact&hide_border=true&bg_color=000d1a&title_color=38bdf8&text_color=bae6fd&langs_count=7" height="165"/>
+<img src="https://github-readme-stats-kappa-mocha-98.vercel.app/api/top-langs/?username=subhashio&layout=compact&hide_border=true&bg_color=000d1a&title_color=38bdf8&text_color=bae6fd&langs_count=7" height="165"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=subhashadhikari057&hide_border=true&background=000d1a&ring=38bdf8&fire=0ea5e9&currStreakLabel=38bdf8&sideLabels=bae6fd&dates=bae6fd&currStreakNum=ffffff&sideNums=ffffff" height="165"/>
+<img src="https://streak-stats.demolab.com?user=subhashio&hide_border=true&background=000d1a&ring=38bdf8&fire=0ea5e9&currStreakLabel=38bdf8&sideLabels=bae6fd&dates=bae6fd&currStreakNum=ffffff&sideNums=ffffff" height="165"/>
 
 </div>
 
@@ -88,8 +88,8 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subhash-adhikari-045018305/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:subhashadhikari057@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/subhashadhikari057)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:subhashadhikari.dev@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/subhashio)
 
 </div>
 
